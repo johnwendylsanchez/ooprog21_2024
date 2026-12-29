@@ -29,3 +29,18 @@ Java programs that practice variables, user input and simple calculations.
 1. Open a terminal in the `Chapter 2` folder.
 2. Compile: `javac CarlysEventPrice.java`
 3. Run: `java CarlysEventPrice`
+
+# Chapter 3
+
+Java programs that practice methods, classes and objects.
+
+| File | Description |
+|------|-------------|
+| `Circle.java` | A class that represents a circle, storing values such as its radius and providing methods to set, get and calculate its measurements. |
+| `FirstAddressExercise.java` | Displays address information using one or more methods. |
+| `TestCircle.java` | Creates `Circle` objects and displays their values to check that the `Circle` class works. |
+
+## How to run
+1. Open a terminal in the `Chapter 3` folder.
+2. Compile: `javac Circle.java TestCircle.java`
+3. Run: `java TestCircle`
