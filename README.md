@@ -14,3 +14,18 @@ Simple beginner Java programs that practice the basics of writing, compiling and
 1. Open a terminal in the `Chapter 1` folder.
 2. Compile: `javac Triangle.java`
 3. Run: `java Triangle`
+
+# Chapter 2
+
+Java programs that practice variables, user input and simple calculations.
+
+| File | Description |
+|------|-------------|
+| `CarlysEventPrice.java` | Asks for the number of guests at a catering event, then calculates and displays the total price. |
+| `SammysRentalPrice.java` | Asks for the number of minutes equipment was rented, then calculates the rental fee based on hours and extra minutes. |
+| `WarmupSleepIn.java` | A logic exercise that decides whether you can sleep in, based on whether it's a weekday or a vacation. |
+
+## How to run
+1. Open a terminal in the `Chapter 2` folder.
+2. Compile: `javac CarlysEventPrice.java`
+3. Run: `java CarlysEventPrice`
