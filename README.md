@@ -44,3 +44,17 @@ Java programs that practice methods, classes and objects.
 1. Open a terminal in the `Chapter 3` folder.
 2. Compile: `javac Circle.java TestCircle.java`
 3. Run: `java TestCircle`
+
+# Chapter 4
+
+Java programs that practice more with methods, including method overloading and Java's built-in `Math` class.
+
+| File | Description |
+|------|-------------|
+| `Billing.java` | Calculates a bill using overloaded methods that accept different inputs, such as price, quantity and a discount, with tax added. |
+| `MathTest.java` | Demonstrates `Math` class methods, such as finding square roots, rounding numbers and getting the larger or smaller of two values. |
+
+## How to run
+1. Open a terminal in the `Chapter 4` folder.
+2. Compile: `javac Billing.java`
+3. Run: `java Billing`
