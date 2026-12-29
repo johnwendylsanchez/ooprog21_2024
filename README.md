@@ -1,3 +1,15 @@
+# Object-Oriented Programming (Java)
+
+My Assignment in Java exercises by chapter, by John Wendyl Sanchez, University of Cebu.
+
+| Chapter | Topics |
+|---------|--------|
+| [Chapter 1](Chapter%201) | Java basics and output |
+| [Chapter 2](Chapter%202) | Variables, input and calculations |
+| [Chapter 3](Chapter%203) | Methods, classes and objects |
+| [Chapter 4](Chapter%204) | More on methods and the `Math` class |
+| [Chapter 5](Chapter%205) | Decision making and strings |
+
 # Chapter 1
 
 Simple beginner Java programs that practice the basics of writing, compiling and running code.
@@ -72,15 +84,3 @@ Java programs that practice decision making with conditions and string handling.
 1. Open a terminal in the `Chapter 5` folder.
 2. Compile: `javac Sortingthreenumbers.java`
 3. Run: `java Sortingthreenumbers`
-
-# Object-Oriented Programming (Java)
-
-My Assignment in Java exercises by chapter, by John Wendyl Sanchez, University of Cebu.
-
-| Chapter | Topics |
-|---------|--------|
-| [Chapter 1](Chapter%201) | Java basics and output |
-| [Chapter 2](Chapter%202) | Variables, input and calculations |
-| [Chapter 3](Chapter%203) | Methods, classes and objects |
-| [Chapter 4](Chapter%204) | More on methods and the `Math` class |
-| [Chapter 5](Chapter%205) | Decision making and strings |
