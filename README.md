@@ -58,3 +58,29 @@ Java programs that practice more with methods, including method overloading and 
 1. Open a terminal in the `Chapter 4` folder.
 2. Compile: `javac Billing.java`
 3. Run: `java Billing`
+
+# Chapter 5
+
+Java programs that practice decision making with conditions and string handling.
+
+| File | Description |
+|------|-------------|
+| `Sortingthreenumbers.java` | Asks for three numbers, then uses `if` statements to display them in order. |
+| `SpoonerismGenerator.java` | Takes names or words and swaps their first letters to create a spoonerism (e.g. "John Smith" becomes "Sohn Jmith"). |
+
+## How to run
+1. Open a terminal in the `Chapter 5` folder.
+2. Compile: `javac Sortingthreenumbers.java`
+3. Run: `java Sortingthreenumbers`
+
+# Object-Oriented Programming (Java)
+
+My Assignment in Java exercises by chapter, by John Wendyl Sanchez, University of Cebu.
+
+| Chapter | Topics |
+|---------|--------|
+| [Chapter 1](Chapter%201) | Java basics and output |
+| [Chapter 2](Chapter%202) | Variables, input and calculations |
+| [Chapter 3](Chapter%203) | Methods, classes and objects |
+| [Chapter 4](Chapter%204) | More on methods and the `Math` class |
+| [Chapter 5](Chapter%205) | Decision making and strings |
